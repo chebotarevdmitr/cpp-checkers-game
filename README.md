@@ -1,0 +1,2 @@
+# cpp-checkers-game
+learning
